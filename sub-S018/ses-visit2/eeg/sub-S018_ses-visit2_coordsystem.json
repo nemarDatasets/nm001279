@@ -1,0 +1,25 @@
+{
+  "EEGCoordinateSystem": "Other",
+  "EEGCoordinateUnits": "m",
+  "EEGCoordinateSystemDescription": "EGI HydroCel Geodesic Sensor Net 256 1.0 3D sensor coordinates from MFF coordinates.xml transformed into RAS head frame (origin at midpoint of LPA/RPA toward Nasion).",
+  "AnatomicalLandmarkCoordinates": {
+    "LPA": [
+      -0.08592,
+      0.0,
+      0.0
+    ],
+    "NAS": [
+      0.0,
+      0.10278,
+      0.0
+    ],
+    "RPA": [
+      0.08592,
+      0.0,
+      0.0
+    ]
+  },
+  "AnatomicalLandmarkCoordinateSystem": "Other",
+  "AnatomicalLandmarkCoordinateUnits": "m",
+  "AnatomicalLandmarkCoordinateSystemDescription": "EGI HydroCel Geodesic Sensor Net 256 1.0 3D sensor coordinates from MFF coordinates.xml transformed into RAS head frame (origin at midpoint of LPA/RPA toward Nasion)."
+}

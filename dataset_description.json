@@ -1,0 +1,30 @@
+{
+  "Name": "Phase-modulated Corticomuscular Coherence In Stroke",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Jessica Cassidy"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The present study was a prospective observational study approved by the Institutional Review Board of the University of North Carolina at Chapel Hill. All participants provided written informed consent prior to enrollment."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.15139/S3/2MFWKR",
+      "DOI": "10.15139/S3/2MFWKR",
+      "Version": "1.0"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/TNSRE.2026.3685567"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework EGI MFF to BrainVision BIDS curator",
+      "Description": "Converted raw EGI Net Amps 400 .mff bundles (257 EEG + 8 Physio Box EMG channels, 3D HydroCel GSN 256 coordinates, and DIN stimulus markers) into non-padded date-scrubbed IEEE_FLOAT_32 BrainVision BIDS-EEG."
+    }
+  ]
+}

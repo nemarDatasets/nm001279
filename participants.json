@@ -1,0 +1,64 @@
+{
+  "sex": {
+    "Description": "Biological sex from Participant_Table.tab",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age at enrollment",
+    "Units": "years"
+  },
+  "lesion_hemisphere": {
+    "Description": "Cerebral hemisphere of primary stroke lesion",
+    "Levels": {
+      "Left": "Left hemisphere",
+      "Right": "Right hemisphere"
+    }
+  },
+  "affected_extremity": {
+    "Description": "Stroke-affected upper extremity tested during the precision grip task",
+    "Levels": {
+      "Left": "Left upper extremity",
+      "Right": "Right upper extremity"
+    }
+  },
+  "stroke_type": {
+    "Description": "Radiologically confirmed stroke etiology",
+    "Levels": {
+      "Ischemic": "Ischemic stroke",
+      "Hemorrhagic": "Hemorrhagic stroke"
+    }
+  },
+  "days_post_stroke_enrollment": {
+    "Description": "Time post-stroke at inpatient rehabilitation enrollment",
+    "Units": "days"
+  },
+  "irf_stay_days": {
+    "Description": "Length of inpatient rehabilitation facility (IRF) stay",
+    "Units": "days"
+  },
+  "lesion_volume_cc": {
+    "Description": "Stroke lesion volume derived from structural MRI",
+    "Units": "cm^3"
+  },
+  "uefm_visit1": {
+    "Description": "Upper Extremity Fugl-Meyer total motor score (max 66) near IRF admission (Visit 1)"
+  },
+  "uefm_visit2": {
+    "Description": "Upper Extremity Fugl-Meyer total motor score (max 66) near IRF discharge (Visit 2)"
+  },
+  "moca_visit1": {
+    "Description": "Montreal Cognitive Assessment total score (max 30) near IRF admission (Visit 1)"
+  },
+  "moca_visit2": {
+    "Description": "Montreal Cognitive Assessment total score (max 30) near IRF discharge (Visit 2)"
+  },
+  "qi_admission": {
+    "Description": "IRF Patient Assessment Instrument Quality Indicators total functional independence score (Self-Care + Mobility) at admission"
+  },
+  "qi_discharge": {
+    "Description": "IRF Patient Assessment Instrument Quality Indicators total functional independence score (Self-Care + Mobility) at discharge"
+  }
+}

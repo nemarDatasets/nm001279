@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Stimulus digital input (DIN) marker onset relative to the start of the run",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Marker duration recorded in the EGI MFF Events XML track",
+    "Units": "s"
+  },
+  "trial_type": {
+    "LongName": "EGI Net Station DIN event code",
+    "Description": "Raw EGI Net Station digital input (DIN) stimulus code from Events_*.xml (an explicit DIN-to-event lookup table is not included in the upstream UNC Dataverse V1.0 deposit)",
+    "Levels": {
+      "D127": "not documented upstream",
+      "D183": "not documented upstream",
+      "D251": "not documented upstream",
+      "D254": "not documented upstream",
+      "D255": "not documented upstream",
+      "IBEG": "not documented upstream",
+      "IEND": "not documented upstream"
+    }
+  }
+}

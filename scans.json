@@ -1,0 +1,8 @@
+{
+  "filename": {
+    "Description": "Relative path to the BrainVision header file"
+  },
+  "acq_time": {
+    "Description": "Acquisition timestamp (anonymized to n/a)"
+  }
+}

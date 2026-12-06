@@ -1,0 +1,24 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-S026_ses-visit1_task-grip_run-01_eeg.eeg
+
+[Marker Infos]
+Mk1=New Segment,,1,1,0
+Mk2=Stimulus,D251,12580,1,0
+Mk3=Stimulus,D255,17636,1,0
+Mk4=Stimulus,D251,25327,1,0
+Mk5=Stimulus,D255,30400,1,0
+Mk6=Stimulus,D251,37923,1,0
+Mk7=Stimulus,D255,42980,1,0
+Mk8=Stimulus,D251,54286,1,0
+Mk9=Stimulus,D255,59343,1,0
+Mk10=Stimulus,D251,72632,1,0
+Mk11=Stimulus,D255,77688,1,0
+Mk12=Stimulus,D251,92227,1,0
+Mk13=Stimulus,D255,97283,1,0
+Mk14=Stimulus,D251,105340,1,0
+Mk15=Stimulus,D255,110413,1,0
+Mk16=Stimulus,D251,122086,1,0
+Mk17=Stimulus,D255,127143,1,0

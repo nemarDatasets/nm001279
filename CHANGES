@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG curation of UNC Dataverse V1.0 (doi:10.15139/S3/2MFWKR; 27 stroke rehabilitation participants across 47 Visit 1/Visit 2 sessions [56 continuous runs], 1000 Hz 256-ch HydroCel EGI EEG + 8-ch bilateral upper-limb EMG converted from .mff to BrainVision).
