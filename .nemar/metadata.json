@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Phase-modulated Corticomuscular Coherence In Stroke",
+  "description": "Longitudinal high-density 256-channel EEG with concurrent 8-channel bilateral upper-extremity EMG from 27 adults with ischemic or hemorrhagic hemiparetic stroke. Participants performed a sustained precision isometric grip task at 20% MVC with the stroke-affected hand near admission to and discharge from inpatient rehabilitation. The dataset supports study of phase-modulated corticomuscular coherence and motor recovery after stroke, and is curated into BIDS-EEG BrainVision format from a UNC Dataverse deposit.",
+  "methods_description": "EEG was recorded at 1000 Hz with an EGI HydroCel Geodesic Sensor Net 256 (Net Amps 400, Net Station 5.4.2) with vertex reference, and EMG with an EGI Physio Box from bilateral FDI, extensor digitorum, flexor digitorum and biceps. Participants performed 5 s isometric grip contractions at 20% MVC with real-time visual force feedback, in 2 blocks of 20 trials, at inpatient rehabilitation admission and discharge. Raw EGI .mff files were converted to BrainVision IEEE_FLOAT_32 with 3D sensor coordinates preserved.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Jessica Cassidy": {
       "orcid": "0000-0003-3469-0399",
@@ -11,6 +16,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "corticomuscular coherence"
+    },
+    {
+      "term": "isometric grip task"
+    },
+    {
+      "term": "Stroke Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
+    },
+    {
+      "term": "high-density EEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.15139/S3/2MFWKR",
@@ -33,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Phase-modulated Corticomuscular Coherence In Stroke",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "31.61 GB (114 files)"
   ],
@@ -51,38 +80,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Longitudinal high-density 256-channel EEG with concurrent 8-channel bilateral upper-extremity EMG from 27 adults with ischemic or hemorrhagic hemiparetic stroke. Participants performed a sustained precision isometric grip task at 20% MVC with the stroke-affected hand near admission to and discharge from inpatient rehabilitation. The dataset supports investigation of phase-modulated corticomuscular coherence and includes clinical phenotypes such as Fugl-Meyer and MoCA scores.",
-  "methods_description": "EEG was recorded at 1000 Hz with an EGI HydroCel GSN 256 net (Net Amps 400, Net Station 5.4.2) with vertex reference, together with 8 EMG channels from an EGI Physio Box. Participants gripped a handheld dynamometer at 20% MVC for 5 s per trial with visual force feedback, across 2 blocks of 20 trials. Recordings were taken at rehabilitation admission and discharge, and the original MFF files were converted to BrainVision BIDS-EEG.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "corticomuscular coherence"
-    },
-    {
-      "term": "isometric grip task"
-    },
-    {
-      "term": "Stroke Rehabilitation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
-    }
-  ],
-  "source_hash": "90489c38d04fde538acc3f64003d51aabf6e7b634a9c62d6a2314bf88b5380bf"
+  "source_hash": "55143ba638d02b057cbc5230941c85043cb60f13b237f996cd6f5b1bcbd7bd84"
 }
