@@ -26,5 +26,6 @@
       "Name": "nemar-digestion-framework EGI MFF to BrainVision BIDS curator",
       "Description": "Converted raw EGI Net Amps 400 .mff bundles (257 EEG + 8 Physio Box EMG channels, 3D HydroCel GSN 256 coordinates, and DIN stimulus markers) into non-padded date-scrubbed IEEE_FLOAT_32 BrainVision BIDS-EEG."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001279"
 }
