@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jessica Cassidy": {
+      "orcid": "0000-0003-3469-0399",
+      "affiliations": [
+        {
+          "name": "University of North Carolina at Chapel Hill"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.15139/S3/2MFWKR",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/TNSRE.2026.3685567",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001279",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001279",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Phase-modulated Corticomuscular Coherence In Stroke",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "31.61 GB (114 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Longitudinal high-density 256-channel EEG with concurrent 8-channel bilateral upper-extremity EMG from 27 adults with ischemic or hemorrhagic hemiparetic stroke. Participants performed a sustained precision isometric grip task at 20% MVC with the stroke-affected hand near admission to and discharge from inpatient rehabilitation. The dataset supports investigation of phase-modulated corticomuscular coherence and includes clinical phenotypes such as Fugl-Meyer and MoCA scores.",
+  "methods_description": "EEG was recorded at 1000 Hz with an EGI HydroCel GSN 256 net (Net Amps 400, Net Station 5.4.2) with vertex reference, together with 8 EMG channels from an EGI Physio Box. Participants gripped a handheld dynamometer at 20% MVC for 5 s per trial with visual force feedback, across 2 blocks of 20 trials. Recordings were taken at rehabilitation admission and discharge, and the original MFF files were converted to BrainVision BIDS-EEG.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "corticomuscular coherence"
+    },
+    {
+      "term": "isometric grip task"
+    },
+    {
+      "term": "Stroke Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
+    }
+  ],
+  "source_hash": "90489c38d04fde538acc3f64003d51aabf6e7b634a9c62d6a2314bf88b5380bf"
+}
